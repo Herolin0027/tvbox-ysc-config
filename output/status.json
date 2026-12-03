@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 20:04:53",
+  "updated_at": "2026-12-04 00:12:16",
   "repo": "Herolin0027/tvbox-ysc-config",
   "sources": [
     {
@@ -105,6 +105,6 @@
   "single_aggregate": {
     "generated": true,
     "source_count": 9,
-    "site_count": 610
+    "site_count": 613
   }
 }
