@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 02:05:17",
+  "updated_at": "2026-12-21 16:06:00",
   "repo": "Herolin0027/tvbox-ysc-config",
   "sources": [
     {
@@ -79,10 +79,9 @@
       "id": "tinghao",
       "name": "挺好分享多仓",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "config_type": "multi",
-      "cached": true
+      "used_url": "http://ztha.top/TVBox/GYCK.json",
+      "error": null,
+      "config_type": "multi"
     },
     {
       "id": "qiaoji",
