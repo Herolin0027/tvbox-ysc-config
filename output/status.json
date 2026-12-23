@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 04:07:01",
+  "updated_at": "2026-12-23 16:02:55",
   "repo": "Herolin0027/tvbox-ysc-config",
   "sources": [
     {
@@ -97,7 +97,7 @@
       "name": "南风",
       "ok": false,
       "used_url": null,
-      "error": "Expecting value: line 1 column 1 (char 0)",
+      "error": "HTTPSConnectionPool(host='gh-proxy.net', port=443): Max retries exceeded with url: /https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json (Caused by NameResolutionError(\"HTTPSConnection(host='gh-proxy.net', port=443): Failed to resolve 'gh-proxy.net' ([Errno -2] Name or service not known)\"))",
       "direct_fallback": true,
       "direct_url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
     }
